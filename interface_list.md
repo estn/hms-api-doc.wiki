@@ -1,4 +1,4 @@
-#   NOVEL  API  
+#   HMS(医院管理系统)  API  
 本接口适用于客户端(Android/IOS/Native)调用, 在不同的环境下，请注意设置IP和PORT
 
 
