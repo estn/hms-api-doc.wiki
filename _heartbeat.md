@@ -1,9 +1,9 @@
-## :tiger: 搜索关键字列表
+## :tiger: 心跳检查接口
 
 * **功能说明**     
-    - 搜索关键字列表  
+    - 用于客户端和服务端检查心跳
 
-* **URL：** https://IP:PORT/novel-user-api/v1/search/keyword
+* **URL：** https://IP:PORT/hms-api-app/v1/heartbeat/ping
 
 * **Authorization：** N 
 
@@ -16,11 +16,8 @@
     ```json
     {
         "code":"ACK.0001",
-        "data":[
-            "爱情",
-            "玄幻",
-            "大唐"
-        ]
+        "msg":"succ",
+        "data":"pong"
     }
     ```
 
@@ -28,5 +25,5 @@
 
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
-    | data   |List\<String>|   | 搜索关键字列表 |
+    | data   |String|   |  |
     

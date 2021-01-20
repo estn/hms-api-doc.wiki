@@ -1,4 +1,4 @@
-#   系统REST接口协议
+#   REST接口协议
 
 
 ### [1. 文档说明]()
@@ -8,10 +8,9 @@
 本接口采用Restful风格提供，支持的协议只能是**HTTPS**。调用方法包括POST、GET、DELETE、PUT
 
 接口返回类型为**JSON**
+### [2. Authorization说明]()
 
-### [2. 参数说明](_parameter)
-
-包括公共参数说明和sign签名算法
+Authorization为Y表示该接口需要在登录的情况下才能调用。在调用此类接口时需要在请求参数中增加token参数。该token参数值为登录接口返回的值	
 
 ### [3. 返回说明](_response)
 
@@ -21,4 +20,4 @@
 
 ### [5. java-sdk](https://gitlab.com/estn_zuo/java-sdk )
 
-Java版本接口调用示例
+Java SDK接口调用示例

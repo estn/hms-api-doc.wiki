@@ -4,43 +4,41 @@
 ### 1. 成功返回
 
 当调用接口成功时，HTTP状态码为 **200**
-调用时，需先判断结果是否为200，如果状态码为200，则进一步解析response里面的数据！数据为调用接口返回的JSON数据
+调用时，需先判断结果是否为200，如果状态码为200，则进一步解析response里面的数据！数据为调用接口返回的JSON数据，并且返回的code节点为"ACK.0001"表示接口处理成功，否则表示处理失败. data节点表示接口返回的数据详情
 
 
 返回实例：
 
 ~~~json
 {
-  "code" : "ACK.0001",
-  "data" : {
-    "orderIdentifier" : "20160217144558000002",
-    "qqno" : "5696641",
-    "amount" : 2,
-    "actualAmount" : 0,
-    "userId" : "100",
-    "orderStatus" : "FAIL",
-    "notifyStatus" : "ASYNC_NOTIFY_ING",
-    "orderTime" : "2016-02-17 14:45:58",
-    "failRemark" : "其他错误",
-    "serialId" : "3c201738863a47148cf2a6f4744581db",
-    "uuid" : "d175abc5fd694c3b81db447549f5dfe9"
-  }
+    "code":"ACK.0001",
+    "msg":"succ",
+    "data":{
+        "admin":{
+            "id":2,
+            "name":"18010558730",
+            "nickname":"estn1",
+            "telephone":"18010558729",
+            "role":"STAFF"
+        },
+        "token":"8d4e8932400942d489f5e49c7643f8a4",
+        "expireTime":1618910214409
+    }
 }
 
 ~~~
 
 
-
 ### 2. 失败返回
 
-当调用接口失败或者系统出现异常信息时，HTTP状态码为200。Response的Body里面的内容如下，code表示一个错误代码，data为错误代码说明
+当调用接口失败或者系统出现异常信息时，HTTP状态码为200。Response的Body里面的内容如下，code表示一个错误代码，msg为错误代码说明
 
 返回实例：
 
 ~~~json
 {
-  "code" : "ACC.0002",
-  "data" : "密码错误"
+    "code":"DFT.0002",
+    "msg":"拒绝访问"
 }
 ~~~
 
