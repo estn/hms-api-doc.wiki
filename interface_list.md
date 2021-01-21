@@ -8,14 +8,11 @@
 * [1.1 新增管理员](_admin_add)
 * [1.2 管理员登录](_auth_login)
 * [1.3 重置管理员密码](_admin_reset_password)
+* [1.4 管理员列表](_admin_list)
 
-
----
-
-* [2.1 同步用户](_sync_admin)
-  
 --- 
-* [3.1 提交血液检测 ](_blood_create)
-* [3.2 更新血液检测 ](_blood_update)
-* [3.3 查询血液检测列表 ](_blood_list)
+* [2.1 提交血液检测 ](_blood_create)
+* [2.2 更新血液检测 ](_blood_update)
+* [2.3 查询血液检测列表 ](_blood_list)
+* [2.4 身高体重 ](_height_weight)
 
