@@ -1,7 +1,7 @@
 ## 🐢 B超
 
 * **功能说明**     
-    - 工作站:B超
+    - 体检步骤:B超
     - 由于参数比较多, 所有参数请参考体检数据结构[Physical](_vo_physical)
 
 * **URL：** https://IP:PORT/hms-api-app/v1/step/b_ultrasonic

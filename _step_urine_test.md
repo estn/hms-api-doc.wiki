@@ -1,7 +1,7 @@
 ## 🐢 尿检
 
 * **功能说明**     
-    - 工作站:尿检
+    - 体检步骤:尿检
     - 由于参数比较多, 所有参数请参考体检数据结构[Physical](_vo_physical)
 
 * **URL：** https://IP:PORT/hms-api-app/v1/step/urine_test

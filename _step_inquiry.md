@@ -1,7 +1,7 @@
 ## 🐢 问诊
 
 * **功能说明**     
-    - 工作站:问诊
+    - 体检步骤:问诊
     - 由于参数比较多, 所有参数请参考体检数据结构[Physical](_vo_physical)
 
 * **URL：** https://IP:PORT/hms-api-app/v1/step/inquiry
