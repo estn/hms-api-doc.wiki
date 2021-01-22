@@ -3,7 +3,7 @@
 
 
 * [更新日志](_release_log)
-#### 账户信息
+#### 🐝 账户信息
 
 * [1.0 心跳检查](_heartbeat)
 * [1.1 管理员登录](_auth_login)
@@ -11,17 +11,17 @@
 * [1.3 重置管理员密码](_admin_reset_password)
 * [1.4 管理员列表](_admin_list)
 
-#### 血常规
+#### 🐑 血常规
 
 * [2.1 提交血液检测 ](_blood_create)
 * [2.2 更新血液检测 ](_blood_update)
 * [2.3 血液检测列表查询 ](_blood_list)
 
-#### 体检信息
+#### 🐳 体检信息
 
 * [3.1 体检列表查询 ](_physical_list)
   
-#### 体检步骤
+#### 🐘 体检步骤
 
 * [4.1 问诊 ](_step_inquiry)
 * [4.2 体质辨识\身高体重 ](_step_physical_identify)
