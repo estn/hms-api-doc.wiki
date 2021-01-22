@@ -21,7 +21,7 @@
 
 * [3.1 体检列表查询 ](_physical_list)
   
-#### 🐘 体检步骤
+#### 🐢 体检步骤
 
 * [4.1 问诊 ](_step_inquiry)
 * [4.2 体质辨识\身高体重 ](_step_physical_identify)
