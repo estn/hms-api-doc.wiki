@@ -68,6 +68,5 @@
 
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
-    | data   |[Page](_vo_pager)|   | 分页信息 |
-    | records   |[Physical](_vo_physical)|   | 体检信息 |
+    | data   |[Physical](_vo_physical)|   | 体检信息 |
     
