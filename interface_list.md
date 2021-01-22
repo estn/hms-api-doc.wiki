@@ -24,7 +24,7 @@
 #### 体检步骤
 
 * [4.1 问诊 ](_step_inquiry)
-* [4.2 体质辨识 ](_step_physical_identify)
+* [4.2 体质辨识\身高体重 ](_step_physical_identify)
 * [4.3 血压 ](_step_blood_pressure)
 * [4.4 尿检 ](_step_urine_test)
 * [4.5 心电图 ](_step_ecg)
