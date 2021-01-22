@@ -5,7 +5,7 @@
 
 * **URL：** https://IP:PORT/hms-api-app/v1/blood_testing/update
 
-* **Authorization：** N 
+* **Authorization：** Y 
 
 * **请求方式：** POST  /  `HTTPS`
 

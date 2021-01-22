@@ -5,14 +5,28 @@
 * [更新日志](_release_log)
 --- 
 * [1.0 心跳检查](_heartbeat)
-* [1.1 新增管理员](_admin_add)
-* [1.2 管理员登录](_auth_login)
+* [1.1 管理员登录](_auth_login)
+* [1.2 新增管理员](_admin_add)
 * [1.3 重置管理员密码](_admin_reset_password)
 * [1.4 管理员列表](_admin_list)
 
 --- 
+
 * [2.1 提交血液检测 ](_blood_create)
 * [2.2 更新血液检测 ](_blood_update)
-* [2.3 查询血液检测列表 ](_blood_list)
-* [2.4 身高体重 ](_height_weight)
+* [2.3 血液检测列表查询 ](_blood_list)
+
+--- 
+
+* [3.1 体检列表查询 ](_physical_list)
+  
+--- 
+
+* [4.1 问诊 ](_step_inquiry)
+* [4.2 体质辨识 ](_step_physical_identify)
+* [4.3 血压 ](_step_blood_pressure)
+* [4.4 尿检 ](_step_urine_test)
+* [4.5 心电图 ](_step_ecg)
+* [4.6 B超 ](_step_b_ultrasonic)
+
 
