@@ -11,7 +11,7 @@
 * [1.3 重置管理员密码](_admin_reset_password)
 * [1.4 管理员列表](_admin_list)
 
-#### 🐑 血常规
+#### 🐑 血液检测
 
 * [2.1 血液检测列表查询 ](_blood_list)
 * [2.2 更新血液检测 ](_blood_update)
