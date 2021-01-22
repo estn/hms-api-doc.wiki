@@ -13,9 +13,8 @@
 
 #### 🐑 血常规
 
-* [2.1 提交血液检测 ](_blood_create)
-* [2.2 更新血液检测 ](_blood_update)
-* [2.3 血液检测列表查询 ](_blood_list)
+* [2.1 更新血液检测 ](_blood_update)
+* [2.2 血液检测列表查询 ](_blood_list)
 
 #### 🐳 体检信息
 
@@ -30,5 +29,6 @@
 * [4.4 尿检 ](_step_urine_test)
 * [4.5 心电图 ](_step_ecg)
 * [4.6 B超 ](_step_b_ultrasonic)
+* [4.7 血液检测 ](_step_blood)
 
 
