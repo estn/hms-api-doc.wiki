@@ -2,7 +2,7 @@
 
 * **功能说明**     
     - 提交血液检检测
-    - 如果该项不检查可以使用"-"来替代条形码
+    - 如果该项不进行检查可以使用"-"来替代条形码
 
 * **URL：** https://IP:PORT/hms-api-app/v1/blood_testing/create
 
