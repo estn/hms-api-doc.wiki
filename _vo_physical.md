@@ -11,7 +11,7 @@
         "updateTime":1611300342000,
         "code":"51011300220202588",
         "codeReverse":"88520202200311015",
-        "codeId":1000,
+        "archiveId":1000,
         "idCard":"513922198702101000",
         "physicalDate":"2021-01-22",
         "physicalYear":2021,
@@ -53,7 +53,7 @@
     | id   |Long|   | ID |
     | code  |String|   | 编码 |
     | codeReverse  |String|   | 编码的反转格式 |
-    | codeId   |Long|   | 编码ID |
+    | archiveId   |Long|   | 编码ID |
     | idCard   |String|   | 身份证 |
     | physicalDate   |String|   | 体检日期 |
     | physicalYear   |Integer|   |  体检年份 |

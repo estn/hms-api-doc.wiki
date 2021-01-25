@@ -10,7 +10,7 @@
         "updateTime":1611234543000,
         "code":"1000",
         "codeReverse":"0001",
-        "codeId":1000,
+        "archiveId":1000,
         "idCard":"513922198702101000",
         "testingDate":"2021-01-21",
         "testingYear":2021,
@@ -34,7 +34,7 @@
     | id   |Long|   | ID |
     | code  |String|   | 编码 |
     | codeReverse  |String|   | 编码的反转格式 |
-    | codeId   |Long|   | 编码ID |
+    | archiveId   |Long|   | 编码ID |
     | idCard   |String|   | 身份证 |
     | testingDate   |String|   | 提交检测日期 |
     | finished   |Boolean|   |  是否检测结束 |

@@ -34,7 +34,7 @@
                     "updateTime":1611300342000,
                     "code":"51011300220202588",
                     "codeReverse":"88520202200311015",
-                    "codeId":1000,
+                    "archiveId":1000,
                     "idCard":"513922198702101000",
                     "physicalDate":"2021-01-22",
                     "physicalYear":2021,
