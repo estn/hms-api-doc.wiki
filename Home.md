@@ -16,7 +16,7 @@ Authorization为Y表示该接口需要在登录的情况下才能调用。在调
 
 返回实例包括成功和失败
 
-### [4. 接口列表](interface_list)
+### [4. 接口列表](InterfaceList)
 
 ### [5. java-sdk](https://gitlab.com/estn_zuo/java-sdk )
 
