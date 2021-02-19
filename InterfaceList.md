@@ -11,6 +11,7 @@
 * [1.3 重置管理员密码](_admin_reset_password)
 * [1.4 管理员列表](_admin_list)
 
+
 #### 🐑 血液检测
 
 * [2.1 血液检测列表查询 ](_blood_list)
@@ -18,8 +19,9 @@
 
 #### 🐳 体检信息
 
-* [3.1 体检列表查询 ](_physical_list)
-* [3.2 更新体检信息 ](_physical_update)
+* [3.1 用户列表查询 ](_user_list)
+* [3.2 体检列表查询 ](_physical_list)
+* [3.3 更新体检信息 ](_physical_update)
   
 #### 🐢 体检步骤
 
