@@ -69,12 +69,35 @@
     | latest   |Boolean|   | 是否为用户最新体检信息 |
 
 ```
+medicalNo                 -> 编号
 medicalTime               -> 体检日期
 medicalOperator           -> 责任医生
 asymptomatic              -> 无症状（1）
-symptomHeadache           -> 头痛（如果有1）
-symptomDizziness          -> 头晕（如果有1）。。。
+symptomHeadache           -> 头痛 2
+symptomDizziness          -> 头晕 3。。。
+symptomPalpitation        -> 心悸 4
+symptomChestStuffiness    -> 胸闷  5
+symptomChestPain          -> 胸痛  6
+symptomChronicCough       -> 咳嗽 7
+symptomExpectoration      -> 吐痰 8
+symptomDyspnea            -> 呼吸困难 9
+symptomPolydipsia         -> 多饮 10
+symptomPolyuria           -> 多尿 11
+symptomWeightLoss         -> 体重下降 12
+symptomLackOfPower        -> 乏力 13
+symptomJointGall          -> 关节肿痛 14
+symptomBlurredVision      -> 视力模糊 15
+symptomUrinaryUrgency     -> 尿急 17
+symptomHandFootNumbness   -> 手脚麻木 16
+symptomDysuria            -> 尿痛 18
+symptomConstipation       -> 便秘 19
+symptomDiarrhea           -> 腹泻 20
+symptomNauseaVomiting     -> 恶心呕吐 21
+symptomDazzle             -> 眼花 22
+symptomTinnitus           -> 耳鸣 23
+symptomBreastBursting     -> 乳房胀痛 24
 symptomOther              -> 其他症状
+symptomOtherStr           -> 症状(其他)
 pulseFrequency            -> 脉率
 respiratoryRate           -> 呼吸频率
 bloodPressureLeftU        -> 左侧收缩压
@@ -218,6 +241,14 @@ hazardVaccinationStr      -> 危险因素控制建议接种疫苗名称
 hazardOthers              -> 危险因素控制建议其他
 hazardOthersStr           -> 危险因素控制建议其他具体
 remark                    -> 指导意见
+inhospitalAdmissiondate1  -> 住院史
+inhospitalCause1          -> 住院原因
+inhospitalLeavedate1      -> 出院日期
+inhospitalOrgName1        -> 医疗机构名称
+inhospitalPatientId1      -> 病案号
+
+Process finished with exit code 0
+
 
 ```
     
