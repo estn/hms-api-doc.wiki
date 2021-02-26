@@ -19,15 +19,6 @@
         "diabetes":false,
         "psychosis":false,
         "disability":true,
-        "orgName":"成都市青白江区大同镇卫生院",
-        "name":"李远能",
-        "nation":"1",
-        "birthday":"1941-09-21",
-        "telephone":"13678089260",
-        "linkmanName":"-",
-        "linkmanPhone":"-",
-        "address":"大同镇界牌村1组",
-        "medicalOperator":"曾思思",
         "basicInfo":{
             "id":2,
             "createTime":1613718393000,
@@ -111,19 +102,6 @@
     | diabetes   |bool|   |糖尿病  |
     |  psychosis  |bool|   | 是否精神病 |
     |  disability  |bool|   |  是否残疾|
-    |  orgName  |String|   | 机构 |
-    |   name |String|   |  姓名|
-    |  nation  |String|   | 民族 |
-    |  birthday  |String|   |生日  |
-    |   telephone |String|   | 本人电话 |
-    |  linkmanName  |String|   |  联系人|
-    |  linkmanPhone  |String|   | 联系人电话 |
-    |  address  |String|   | 现住地址 |
-    |  medicalOperator  |String|   | 责任医生 |
-    
-    
-
-
 
 
 
