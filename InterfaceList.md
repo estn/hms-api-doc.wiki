@@ -10,6 +10,7 @@
 * [1.2 新增管理员](_admin_add)
 * [1.3 重置管理员密码](_admin_reset_password)
 * [1.4 管理员列表](_admin_list)
+* [1.5 医生列表](_doctor_list)
 
 
 #### 🐑 血液检测
